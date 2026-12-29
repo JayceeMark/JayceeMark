@@ -3,7 +3,6 @@
 
   <br/><br/>
 
-  <!-- Quick Action Buttons -->
   <p>
     <a href="https://jayceeportfolioweb.vercel.app">
       <img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20SITE-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0D10" alt="Portfolio" />
@@ -16,25 +15,12 @@
     </a>
   </p>
 
-  <!-- Status & Profile Views -->
   <p>
     <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10" alt="Status" />
     <img src="https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10" alt="Location" />
     <img src="https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10" alt="Profile Views" />
   </p>
 </div>
-
-  <!-- Status & Profile Views -->
-  <p>
-    <img src="[https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10](https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10)" alt="Status" />
-    <img src="[https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10](https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10)" alt="Location" />
-    <img src="[https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10](https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10)" alt="Profile Views" />
-  </p>
-</div>
-<div align="center">
-
-<!-- Top Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0D10,50:0F1419,100:10B981&height=180&section=header&text=JAYCEE%20MARK%20M.%20ONG&fontSize=38&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Data%20Analytics%20%7C%20B.S.%20Computer%20Science&descAlignY=62&descColor=38BDF8&descSize=16" width="100%" alt="Header Banner" />
 
 <!-- Animated Typing Sub-header -->
 <a href="https://jayceeportfolioweb.vercel.app">
