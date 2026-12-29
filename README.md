@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="JAYCEE ASCII Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/JayceeMark/JayceeMark/main/banner.svg?v=4" alt="JAYCEE Banner" width="100%" />
 </div>
 
 <div align="center">
