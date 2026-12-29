@@ -1,21 +1,36 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/JayceeMark/JayceeMark/main/banner.svg?v=4" alt="JAYCEE Banner" width="100%" />
+
+  <br/><br/>
+
+  <!-- Quick Action Buttons -->
+  <p>
+    <a href="https://jayceeportfolioweb.vercel.app">
+      <img src="https://img.shields.io/badge/PORTFOLIO-LIVE%20SITE-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0D10" alt="Portfolio" />
+    </a>
+    <a href="mailto:jayceemarkong07@gmail.com">
+      <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-38BDF8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0D10" alt="Email" />
+    </a>
+    <a href="https://github.com/JayceeMark">
+      <img src="https://img.shields.io/badge/GITHUB-@JayceeMark-E2E8F0?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0D10" alt="GitHub" />
+    </a>
+  </p>
+
+  <!-- Status & Profile Views -->
+  <p>
+    <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10" alt="Status" />
+    <img src="https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10" alt="Profile Views" />
+  </p>
 </div>
 
-<div align="center">
-
-<!-- Animated Typing Header -->
-<a href="https://jayceeportfolioweb.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=JAYCEE+MARK+M.+ONG;CYBERSECURITY+%26+DATA+ANALYTICS;B.S.+COMPUTER+SCIENCE" alt="Typing SVG" />
-</a>
-
-<!-- Obsidian ASCII Sub-Banner -->
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│   > jaycee@ong~  //  STI College Novaliches · Metro Manila, PH       │
-│   > status       ::  Open for Cybersecurity & Data Analytics OJT     │
-└──────────────────────────────────────────────────────────────────────┘
-```
+  <!-- Status & Profile Views -->
+  <p>
+    <img src="[https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10](https://img.shields.io/badge/STATUS-OPEN%20FOR%20OJT%2FINTERNSHIPS-10B981?style=flat-square&labelColor=0A0D10)" alt="Status" />
+    <img src="[https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10](https://img.shields.io/badge/LOCATION-METRO%20MANILA%2C%20PH-38BDF8?style=flat-square&labelColor=0A0D10)" alt="Location" />
+    <img src="[https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10](https://komarev.com/ghpvc/?username=JayceeMark&style=flat-square&color=10B981&label=PROFILE+VIEWS&labelColor=0A0D10)" alt="Profile Views" />
+  </p>
+</div>
 <div align="center">
 
 <!-- Top Capsule Banner -->
